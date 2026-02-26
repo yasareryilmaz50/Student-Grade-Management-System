@@ -1,0 +1,14 @@
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\bin\Debug\net10.0\proje2.exe
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\bin\Debug\net10.0\proje2.deps.json
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\bin\Debug\net10.0\proje2.runtimeconfig.json
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\bin\Debug\net10.0\proje2.dll
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\bin\Debug\net10.0\proje2.pdb
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\proje2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\proje2.AssemblyInfoInputs.cache
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\proje2.AssemblyInfo.cs
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\proje2.csproj.CoreCompileInputs.cache
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\proje2.dll
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\refint\proje2.dll
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\proje2.pdb
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\proje2.genruntimeconfig.cache
+C:\Users\yasar\Desktop\cvprojeler\proje2\proje2\obj\Debug\net10.0\ref\proje2.dll
